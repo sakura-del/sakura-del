@@ -1,7 +1,7 @@
 {
   "username": "sakura-del",
   "name": null,
-  "bio": "Guiyang Institute of Information Science and Technology",
+  "bio": null,
   "blog": "https://veripaper.me",
   "created_at": "2025-08-28T06:07:31Z",
   "avatar_url": "https://avatars.githubusercontent.com/u/229069707?v=4",
@@ -10,22 +10,22 @@
   "stars": 0,
   "followers": 0,
   "following": 0,
-  "commits": 859,
-  "loc_add": 324342,
-  "loc_del": 28071,
-  "loc": 296271,
+  "commits": 882,
+  "loc_add": 330578,
+  "loc_del": 28235,
+  "loc": 302343,
   "languages": {
-    "Python": 6277204,
-    "TypeScript": 1532682,
-    "Vue": 1172085,
+    "Python": 6406582,
+    "TypeScript": 1581056,
+    "Vue": 1214426,
     "JavaScript": 131958,
     "Shell": 29554,
     "CSS": 18781,
     "HTML": 13145,
-    "Jinja": 6424,
+    "Jinja": 6758,
     "Dockerfile": 6419,
     "PowerShell": 5249,
     "Mako": 670
   },
-  "_ts": 1796559043.0365667
+  "_ts": 1796651212.5278413
 }
