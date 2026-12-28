@@ -5,21 +5,21 @@
   "blog": "https://veripaper.me",
   "created_at": "2025-08-28T06:07:31Z",
   "avatar_url": "https://avatars.githubusercontent.com/u/229069707?v=4",
-  "repos": 4,
-  "contributed": 5,
+  "repos": 5,
+  "contributed": 7,
   "stars": 3,
   "followers": 0,
   "following": 0,
-  "commits": 1012,
-  "loc_add": 491204,
-  "loc_del": 90664,
-  "loc": 400540,
+  "commits": 1014,
+  "loc_add": 519743,
+  "loc_del": 90995,
+  "loc": 428748,
   "languages": {
-    "Python": 8575420,
-    "TypeScript": 2543906,
+    "Python": 9280494,
+    "Shell": 47045,
+    "JavaScript": 353411,
+    "TypeScript": 2547032,
     "Vue": 1804146,
-    "JavaScript": 343217,
-    "Shell": 41626,
     "CSS": 128621,
     "HTML": 102825,
     "Jinja": 7608,
@@ -27,5 +27,5 @@
     "Dockerfile": 8530,
     "Mako": 670
   },
-  "_ts": 1798367345.8720696
+  "_ts": 1798458582.5027633
 }
